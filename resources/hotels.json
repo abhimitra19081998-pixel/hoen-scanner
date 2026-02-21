@@ -1,0 +1,17 @@
+[
+  {
+    "city": "petalborough",
+    "kind": "hotel",
+    "title": "Hoen Grand Hotel"
+  },
+  {
+    "city": "rustburg",
+    "kind": "hotel",
+    "title": "Rustburg Palace"
+  },
+  {
+    "city": "shaleport",
+    "kind": "hotel",
+    "title": "Shaleport Suites"
+  }
+]
